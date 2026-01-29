@@ -7,7 +7,7 @@ User = get_user_model()
 def yandex_login(request):
     return redirect(
         f"https://lara2-dev.app.lizaalert.ru/oauth?"
-        f"&client_secret=LoOHRCodTO4d7NzeyXWT0Ai08wORSwCuQh1gE68gDilpFNYateHEzQsVEPHHATjRr3tUmmsovQnPJk3vzXuZXbXQk8PuOHSw8jCU"
+        f"&client_secret="
         f"&redirect_uri=/yandex-token"
     )
 
@@ -17,7 +17,7 @@ def yandex_callback(request):
     if not code:
         return redirect("/admin/login/")
     headers = {
-        'Authorization': f'Bearer LoOHRCodTO4d7NzeyXWT0Ai08wORSwCuQh1gE68gDilpFNYateHEzQsVEPHHATjRr3tUmmsovQnPJk3vzXuZXbXQk8PuOHSw8jCU',
+        'Authorization': f'Bearer ',
         'Accept': 'application/json' # Often useful to specify you expect JSON
     }
     response = requests.post(
