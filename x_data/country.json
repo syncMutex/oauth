@@ -1,0 +1,65 @@
+[
+    {
+        "model": "address.country",
+        "pk": "9ece3263-69c3-45a3-93b4-b2a673f7f86f",
+        "fields": {
+            "name": "Армения"
+        }
+    },
+    {
+        "model": "address.country",
+        "pk": "43ad35f3-55b8-4ac5-93c5-aabe2f89aaaf",
+        "fields": {
+            "name": "Азербайджан"
+        }
+    },
+    {
+        "model": "address.country",
+        "pk": "3c208c91-438d-4b99-acfa-b8e9839df9e7",
+        "fields": {
+            "name": "Беларусь"
+        }
+    },
+    {
+        "model": "address.country",
+        "pk": "968ea51b-ac89-4042-ac35-bb7c2983e7b7",
+        "fields": {
+            "name": "Казахстан"
+        }
+    },
+    {
+        "model": "address.country",
+        "pk": "e9331486-4d4b-461d-818a-8b002c35cef8",
+        "fields": {
+            "name": "Киргизия"
+        }
+    },
+    {
+        "model": "address.country",
+        "pk": "a178ce06-dce0-4c2b-87cd-4955ffc8f983",
+        "fields": {
+            "name": "Молдавия"
+        }
+    },
+    {
+        "model": "address.country",
+        "pk": "1145b7eb-5dd6-4a93-97a7-793d43375527",
+        "fields": {
+            "name": "Россия"
+        }
+    },
+    {
+        "model": "address.country",
+        "pk": "7797d918-aa83-4bc7-9503-de64c9e241a3",
+        "fields": {
+            "name": "Таджикистан"
+        }
+    },
+    {
+        "model": "address.country",
+        "pk": "60d4c67f-5ee5-4587-a5b7-a0ce31c0590f",
+        "fields": {
+            "name": "Узбекистан"
+        }
+    }
+]

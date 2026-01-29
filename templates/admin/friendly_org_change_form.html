@@ -1,0 +1,14 @@
+{% extends 'admin/change_form.html' %} 
+{% load i18n admin_urls %} 
+{% block submit_buttons_bottom %} 
+{{ block.super }}
+<div>
+    <input
+        type="submit"
+        name="_change_api_key"
+        value="{% trans "Пересоздать API код" %}"
+        class="default"
+    />
+    <!-- Add any other custom buttons here -->
+</div>
+{% endblock %}

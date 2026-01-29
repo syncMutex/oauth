@@ -1,0 +1,30 @@
+[
+    {
+        "model": "dirs.contacttype",
+        "pk": "24bb6421-e210-486a-b9b2-7294197957aa",
+        "fields": {
+            "name": "БВП"
+        }
+    },
+    {
+        "model": "dirs.contacttype",
+        "pk": "b3bc688b-816d-4624-9e24-e0ddffc37992",
+        "fields": {
+            "name": "Полиция"
+        }
+    },
+    {
+        "model": "dirs.contacttype",
+        "pk": "00c1d5ef-c0f1-4cd8-a67d-6b26f325f8e3",
+        "fields": {
+            "name": "Заявитель"
+        }
+    },
+    {
+        "model": "dirs.contacttype",
+        "pk": "aec64717-18f7-47ea-b754-c6884655ab01",
+        "fields": {
+            "name": "Родственник"
+        }
+    }
+]

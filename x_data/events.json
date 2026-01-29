@@ -1,0 +1,121 @@
+[
+    {
+        "model": "notification.event",
+        "pk": "b59afba7-eaf9-4d32-a683-7802caa79a81",
+        "fields": {
+            "name": "Создана заявка"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "00e5af77-39fb-4a2b-a086-d206ff2b6d81",
+        "fields": {
+            "name": "Создан поиск"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "3eb7196f-5d14-4e1f-b81a-eebf5a94c9ec",
+        "fields": {
+            "name": "Обновлена заявка"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "cdd61cca-d7fc-42d7-9d36-0597aa5fa50a",
+        "fields": {
+            "name": "Обновлен поиск"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "7f627bd2-9ffe-4bde-96ab-53a5c790fe2a",
+        "fields": {
+            "name": "Обновлен БВП"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "fba15df5-4546-4c2e-9399-e45ebf1f9068",
+        "fields": {
+            "name": "Добавлен комментарий к инциденту"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "8c29cdd7-83ab-4be4-be5a-e89e437c2fc5",
+        "fields": {
+            "name": "Добавлен отчет к инциденту"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "983707be-2994-48fc-90a5-4c9f677bd805",
+        "fields": {
+            "name": "Добавлена плановая запись в календарь"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "66667e9e-d497-48c7-b3da-3dd6cae4d0f1",
+        "fields": {
+            "name": "Начато дежурство"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "245917ab-f30d-4929-a93c-673ef4933b4e",
+        "fields": {
+            "name": "Остановлено дежурство"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "0f9a2c78-9953-4fa4-b606-5918b77b8533",
+        "fields": {
+            "name": "Вам назначено согласование"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "fd335e35-00e0-43d3-8ce5-5f04e7eadce4",
+        "fields": {
+            "name": "Согласование завершено"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "f288e07e-96e2-48e9-b7a4-ee8d1601db56",
+        "fields": {
+            "name": "Добавлена новая задача"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "02e05556-cf9d-495c-a023-030ced133c43",
+        "fields": {
+            "name": "Начата работа над задачей"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "b2ccc716-43a9-4252-a0e4-2999496c0746",
+        "fields": {
+            "name": "Закончена работа над задачей"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "03e75db5-329a-411e-b00f-c8fe3306457e",
+        "fields": {
+            "name": "Задача изменена"
+        }
+    },
+    {
+        "model": "notification.event",
+        "pk": "43691c5f-fe4c-474f-bf00-0b16e47c5376",
+        "fields": {
+            "name": "Новый поиск в активном статусе"
+        }
+    }
+]

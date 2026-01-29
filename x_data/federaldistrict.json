@@ -1,0 +1,66 @@
+[
+    {
+        "model": "address.federaldistrict",
+        "pk": "a1835d54-9e78-42de-944c-1c894d300ac5",
+        "fields": {
+            "name": "Центральный федеральный округ",
+            "country": "1145b7eb-5dd6-4a93-97a7-793d43375527"
+        }
+    },
+    {
+        "model": "address.federaldistrict",
+        "pk": "6e62074a-b631-4311-aea4-d849b8f9cf69",
+        "fields": {
+            "name": "Северо-Западный федеральный округ",
+            "country": "1145b7eb-5dd6-4a93-97a7-793d43375527"
+        }
+    },
+    {
+        "model": "address.federaldistrict",
+        "pk": "7af0a290-ca09-40b5-915d-66f5c0862df8",
+        "fields": {
+            "name": "Южный федеральный округ",
+            "country": "1145b7eb-5dd6-4a93-97a7-793d43375527"
+        }
+    },
+    {
+        "model": "address.federaldistrict",
+        "pk": "b3819dc9-b53e-4c2a-814d-568e06820363",
+        "fields": {
+            "name": "Северо-Кавказский федеральный округ",
+            "country": "1145b7eb-5dd6-4a93-97a7-793d43375527"
+        }
+    },
+    {
+        "model": "address.federaldistrict",
+        "pk": "7b46da8d-148c-4452-aa2d-d58a3ef8cb68",
+        "fields": {
+            "name": "Приволжский федеральный округ",
+            "country": "1145b7eb-5dd6-4a93-97a7-793d43375527"
+        }
+    },
+    {
+        "model": "address.federaldistrict",
+        "pk": "3ea76bb6-1411-40fe-ade8-5b3a16d4779b",
+        "fields": {
+            "name": "Уральский федеральный округ",
+            "country": "1145b7eb-5dd6-4a93-97a7-793d43375527"
+        }
+    },
+    {
+        "model": "address.federaldistrict",
+        "pk": "96e015d0-39f8-415e-bd95-cbdb2b2da10d",
+        "fields": {
+            "name": "Сибирский федеральный округ",
+            "country": "1145b7eb-5dd6-4a93-97a7-793d43375527"
+        }
+    },
+    {
+        "model": "address.federaldistrict",
+        "pk": "7fbdcc08-9846-409b-9483-20be8bc2e300",
+        "fields": {
+            "name": "Дальневосточный федеральный округ",
+            "country": "1145b7eb-5dd6-4a93-97a7-793d43375527"
+        }
+    }
+]

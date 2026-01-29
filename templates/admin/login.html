@@ -1,0 +1,11 @@
+{% extends 'admin/login.html' %}
+{% block content %}
+{{ block.super }}
+{% for key, value in error %}
+    <p>{{ key }} {{ value }}</p>
+{% endfor %}
+
+<div class="submit-row">
+    <a href="{% url 'yandex_login' %}"><p style="text-align:center">Login with Yandex ID</p></a>
+</div>
+{% endblock %}
